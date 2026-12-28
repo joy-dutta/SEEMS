@@ -5,7 +5,11 @@
 
 ## How this connects to SEEMS
 
-SEEMS separates an AI proposal from the checks needed to trust it. This review asks what happens when people or organizations accept AI-generated code, text, analysis or decisions before doing that checking and assigning ownership. It calls the deferred work **verification debt**.
+In SEEMS, an AI suggestion is not the end of a charging decision: someone still needs to know whether it was feasible, what was checked, and who was responsible. As AI use grows, the same question arises in software, education and other settings where people rely on generated outputs. This paper calls the checking, documentation and accountability work that accumulates when outputs are accepted too soon **verification debt**.
+
+## What we do in this study
+
+We use vibe coding as a starting point for a critical integrative review of studies, documented cases, practitioner discussions and responsible AI literature. We trace how verification debt builds up when quick output is mistaken for verified work, weaknesses go unnoticed, or responsibility for checking is unclear. We then use the Four-Pillar Safety Awareness Framework to discuss how people can understand AI's limits, verify outputs, work securely and ethically, and build accountability and continuous learning. The review connects these practices to the work teams and institutions inherit when verification is deferred.
 
 ![Fast AI production creates a backlog of unchecked work that people address through four safety awareness pillars.](figures/research_overview.png)
 
@@ -13,7 +17,7 @@ SEEMS separates an AI proposal from the checks needed to trust it. This review a
 
 ## Why it matters in practice
 
-An organization can generate software or analysis quickly and still face security problems, rework or unclear responsibility later. The paper offers a vocabulary and a four-pillar framework for asking who checks the output, how they check it, and who owns the decision. It is a critical integrative review, not a simulator or an experimental code release.
+A charging service can produce thousands of recommendations or transaction records long before anyone has time to check them. A school can prepare teaching materials quickly and still pass an unsupported claim to students; a software team can ship a generated change and discover a security weakness later. In each setting, faster production moves work somewhere else if no one is assigned to check the output. Naming that work helps a team decide what evidence it needs before release, who will check it, and who will be responsible if an error is found. This is a review and a practical framework, not an experimental code release.
 
 ## Paper companion
 

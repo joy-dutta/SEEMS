@@ -5,7 +5,11 @@
 
 ## How this connects to SEEMS
 
-The optimization study asks how to use fixed and mobile chargers. This paper asks how agentic AI can coordinate those resources around driver preferences and operator priorities, while the simulator still determines which options are feasible. It studies how to make the decision understandable without giving the AI direct control of chargers.
+The first SEEMS study asks how to use fixed and mobile charging capacity together. This IEEE Network study picks up when a driver needs a recommendation and the operator has to respond to changing queues and available chargers. It adds a way for AI to help coordinate those decisions and explain them without taking over the controls.
+
+## What we do in this study
+
+We use a simulator to examine how an AI coordinator can turn driver preferences and operator priorities into a recommendation. The simulator establishes which choices are possible based on factors such as charger availability and battery capacity. The coordinator selects from those choices and explains the trade-off. A proof of concept compares bounded AI-assisted coordination with deterministic approaches under routine and stressed conditions.
 
 ![The simulator checks feasibility before an AI coordinator selects and explains a charging option.](figures/research_overview.png)
 
@@ -13,7 +17,7 @@ The optimization study asks how to use fixed and mobile chargers. This paper ask
 
 ## Why it matters in practice
 
-A driver may prioritize a short wait while the operator wants to avoid an unnecessary dispatch. A bounded coordinator can explain the trade-off in a recommendation without overriding a charger queue or battery limit. The article tests this idea in a simulator.
+A driver told to use a mobile charger instead of the nearest fixed station has a fair question: why take the detour? A useful answer might be that the fixed station has a long queue and the mobile option is expected to start charging sooner even after travel. The operator, in turn, may prefer to keep a mobile charger available if a fixed port will free up soon. An explanation makes that trade-off visible so the recommendation can be checked and challenged. The article tests this idea in a simulator; it does not give the AI direct control of chargers.
 
 ## Paper companion
 

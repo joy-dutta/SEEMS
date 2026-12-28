@@ -5,7 +5,11 @@
 
 ## How this connects to SEEMS
 
-The charging studies split work among local decisions, coordination and operating constraints. This paper takes the same design question beyond charging. It proposes a layered architecture that distinguishes local interpretation, agent decisions, collective learning, collaboration and human oversight.
+In the charging studies, the vehicle handles some information locally, the operator coordinates shared resources, and checks limit what can be done. A similar division of work can help when several devices or services need to act together in other settings. This study takes that design question beyond charging: which decisions should stay local, which call for collaboration, and when should a person step in?
+
+## What we do in this study
+
+We propose a conceptual architecture that brings together edge large language models, agentic AI, distributed intelligence, collaborative AI and human oversight. Local models interpret context; agents decide what to do; distributed intelligence supports collective learning; and collaboration helps agents coordinate their actions. Human oversight gives people a defined role in reviewing or intervening when needed. We illustrate the design in a smart building and discuss how its roles could translate to healthcare, city services and education.
 
 ![A smart building illustrates local interpretation, agent decisions, distributed learning, collaboration and human oversight.](figures/research_overview.png)
 
@@ -13,7 +17,7 @@ The charging studies split work among local decisions, coordination and operatin
 
 ## Why it matters in practice
 
-In a building, hospital, city service or school, a system designer must decide what stays local, what needs coordination and what requires human review. This paper provides a conceptual starting point for making those choices explicit, not a claim that the architecture has been deployed or benchmarked.
+Imagine two rooms asking for more cooling while the building is trying to stay within a shared energy budget. A room's device can interpret what occupants need, but changing the cooling schedule without checking with other rooms could shift the problem elsewhere. A coordinated design lets local devices handle local context, agents reconcile competing needs, and a facilities manager review decisions that affect several rooms. The same questions about information sharing and decision authority arise in hospitals and schools. The paper is a design guide for thinking through those roles, not evidence of a deployed or benchmarked system.
 
 ## Paper companion
 

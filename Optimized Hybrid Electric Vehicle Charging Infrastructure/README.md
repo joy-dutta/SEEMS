@@ -5,7 +5,11 @@
 
 ## How this connects to SEEMS
 
-This study asks where to send mobile chargers when fixed stations are busy, what price to offer, and how drivers respond. The operator makes offers; each driver weighs price, travel and expected wait among feasible options. This gives SEEMS its starting point: the operator and driver decisions that determine whether additional mobile capacity actually helps.
+This is the starting point for SEEMS: fixed stations provide everyday charging capacity, while mobile charging vehicles can bring extra capacity to places that are busy at particular times. But adding a mobile charger does not automatically make it useful to drivers. We start by studying both sides of the decision: what the operator can offer and what drivers would actually choose.
+
+## What we do in this study
+
+We model a charging operator that decides where to send mobile chargers and what price to offer. Drivers then choose among feasible options based on price, travel distance and expected waiting time. This order, in which the operator makes an offer and drivers respond, is the idea behind the Stackelberg model. We use simulation to compare how different fixed and mobile charging configurations serve demand.
 
 ![A busy fixed station, mobile charging support, and a driver comparing price, distance and wait.](figures/research_overview.png)
 
@@ -13,7 +17,7 @@ This study asks where to send mobile chargers when fixed stations are busy, what
 
 ## Why it matters in practice
 
-A city or campus can use this model to examine when temporary charging support might improve access and when the extra travel and operating cost might outweigh the benefit. The evidence comes from synthetic experiments, not a field deployment.
+Imagine a campus where charging queues build up when the working day ends. Dispatching a mobile charger to a nearby meeting point could give drivers another option, but a long detour or a high price could leave the mobile charger underused while the queue remains. The model lets planners explore those trade-offs before spending money on a larger mobile fleet or more fixed ports. It helps frame where and when to investigate temporary capacity instead of assuming that every busy site needs the same response. The evidence comes from simulated demand, not a field deployment.
 
 ## Paper companion
 

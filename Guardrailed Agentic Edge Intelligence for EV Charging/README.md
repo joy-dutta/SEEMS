@@ -5,7 +5,11 @@
 
 ## How this connects to SEEMS
 
-This work takes explainable coordination a step further. It asks what AI may propose when a fixed station loses a port, the grid restricts power, or emergency EVs arrive. A fine-tuned operator agent reasons over the situation, but deterministic rules govern feasibility and fallback. A separate EV-side decision process uses the driver's private preference with the operator's feasible options.
+The IEEE Network study shows how AI can help explain a charging recommendation. Here we ask a different question: who gets the final say when a recommendation affects real charging equipment or uses information a driver would rather keep private? This study gives those decisions distinct owners: the charging system checks what it can offer, and the vehicle can consider the driver's preferences locally.
+
+## What we do in this study
+
+We test a fine-tuned operator-side agent in simulated conditions such as charger outages, grid power limits and urgent charging requests. Deterministic guardrails check its proposals against rules for meeting points, mobile charger battery limits and waiting times, and govern fallback decisions. The vehicle receives feasible options from the operator and can use a separate local language model to interpret the driver's preference and choose among them. We evaluate the operator design in a weekday simulation and examine the local decision separately in a focused driver-intent study.
 
 ![A guardrailed operator proposes actions and the EV-side LLM processes private driver intent separately.](figures/research_overview.png)
 
@@ -13,7 +17,7 @@ This work takes explainable coordination a step further. It asks what AI may pro
 
 ## Why it matters in practice
 
-A charging service can be more responsive to a disruption without treating an AI suggestion as an executable command. Keeping raw preferences out of the operator payload can also limit what drivers need to disclose. The evidence is a simulation and a focused intent study, not a field safety or privacy guarantee.
+Suppose a fixed port goes offline while a driver needs a short stop for a personal reason. The operator needs to know which chargers are available and which alternatives meet the waiting-time and battery limits, but it does not need to know the driver's reason. The vehicle can use that reason locally, while the operator's rules block an infeasible suggestion and determine the fallback. This division gives operators a way to verify which actions were allowed without asking drivers to disclose their raw preferences. The evidence is a simulation and a focused intent study, not a field safety or privacy guarantee.
 
 ## Paper companion
 
