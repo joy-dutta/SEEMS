@@ -17,6 +17,6 @@ A charging service can be more responsive to a disruption without treating an AI
 
 ## Paper companion
 
-[Agentic-EV-Charging companion repository](https://github.com/joy-dutta/Agentic-EV-Charging). The private companion preserves the original evidence and figures and adds the simulator, archived experiments, training data and offline verification instructions. Public access is planned after acceptance and release approval.
+[Guardrailed agentic edge EV charging companion repository](https://github.com/joy-dutta/guardrailed-agentic-edge-ev-charging). The private companion preserves the original evidence and figures and adds the simulator, archived experiments, training data and offline verification instructions. Public access is planned after acceptance and release approval.
 
 [Back to SEEMS](../README.md)
