@@ -24,3 +24,25 @@ Suppose a fixed port goes offline while a driver needs a short stop for a person
 [Guardrailed agentic edge EV charging companion repository](https://github.com/joy-dutta/guardrailed-agentic-edge-ev-charging). Use this companion to check the five-seed weekday comparison, follow individual driver choices, or reproduce the offline checks. It includes the simulator, synthetic training data and figure guides. This companion requires authorized GitHub access.
 
 [Back to SEEMS](../README.md)
+
+## How to Cite
+
+**Cite the paper** when referring to the research contribution, methods, framework, or findings.
+
+> J. Dutta, Z. Husain, R. Mizouni, S. Singh, H. Otrok, and T. H. M. El-Fouly, "Guardrailed Agentic Edge Intelligence for Safe and Privacy-Preserving EV Charging Coordination," *Applied Energy*. **Status:** Submitted (Under Review).
+
+Use the final published citation once it becomes available.
+
+**Cite the companion repository** when using the supporting materials for this study. The reference below identifies the paper's companion rather than the SEEMS project as a whole.
+
+> J. Dutta, Z. Husain, R. Mizouni, S. Singh, H. Otrok, and T. H. M. El-Fouly, "Guardrailed Agentic Edge Intelligence for Safe and Privacy-Preserving EV Charging Coordination: paper companion," GitHub repository, 2026. Available: [https://github.com/joy-dutta/guardrailed-agentic-edge-ev-charging](https://github.com/joy-dutta/guardrailed-agentic-edge-ev-charging).
+
+```bibtex
+@misc{guardrailed_agentic_edge_ev_charging_repo,
+  author       = {Dutta, Joy and Husain, Zainab and Mizouni, Rabeb and Singh, Shakti and Otrok, Hadi and El-Fouly, Tarek H. M.},
+  title        = {{Guardrailed Agentic Edge Intelligence for Safe and Privacy-Preserving EV Charging Coordination: paper companion}},
+  howpublished = {\url{https://github.com/joy-dutta/guardrailed-agentic-edge-ev-charging}},
+  year         = {2026},
+  note         = {Accessed: <month> <year>}
+}
+```

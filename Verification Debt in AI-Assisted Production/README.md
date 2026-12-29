@@ -24,3 +24,25 @@ A charging service can produce thousands of recommendations or transaction recor
 [Verification debt companion repository](https://github.com/joy-dutta/verification-debt-ai-production). Use the framework guide to trace where checking work goes when a team accepts an AI output too soon. The review-scope note explains which kinds of studies and cases support the argument. This companion requires authorized GitHub access.
 
 [Back to SEEMS](../README.md)
+
+## How to Cite
+
+**Cite the paper** when referring to the research contribution, methods, framework, or findings.
+
+> J. Dutta, R. Mizouni, S. Singh, H. Otrok, and T. H. M. El-Fouly, "Verification Debt in AI-Assisted Production: Vibe Coding, Institutional Responsibility, and the Hidden Work of Generative AI Adoption," *IEEE Access*. **Status:** Under review.
+
+Use the final published citation once it becomes available.
+
+**Cite the companion repository** when using the supporting materials for this study. The reference below identifies the paper's companion rather than the SEEMS project as a whole.
+
+> J. Dutta, R. Mizouni, S. Singh, H. Otrok, and T. H. M. El-Fouly, "Verification Debt in AI-Assisted Production: Vibe Coding, Institutional Responsibility, and the Hidden Work of Generative AI Adoption: paper companion," GitHub repository, 2026. Available: [https://github.com/joy-dutta/verification-debt-ai-production](https://github.com/joy-dutta/verification-debt-ai-production).
+
+```bibtex
+@misc{verification_debt_ai_production_repo,
+  author       = {Dutta, Joy and Mizouni, Rabeb and Singh, Shakti and Otrok, Hadi and El-Fouly, Tarek H. M.},
+  title        = {{Verification Debt in AI-Assisted Production: Vibe Coding, Institutional Responsibility, and the Hidden Work of Generative AI Adoption: paper companion}},
+  howpublished = {\url{https://github.com/joy-dutta/verification-debt-ai-production}},
+  year         = {2026},
+  note         = {Accessed: <month> <year>}
+}
+```

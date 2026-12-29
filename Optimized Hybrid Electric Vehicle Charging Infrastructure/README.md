@@ -29,3 +29,25 @@ Imagine a campus where charging queues build up when the working day ends. Dispa
 - [Simulation videos](simulation-videos/README.md): follow arrivals, cumulative assignments and mobile deployments over a simulated shift.
 
 [Back to SEEMS](../README.md)
+
+## How to Cite
+
+**Cite the paper** when referring to the research contribution, methods, framework, or findings.
+
+> J. Dutta, Z. Husain, R. Mizouni, S. Singh, T. H. M. El-Fouly, and H. Otrok, "User-Centric Optimized Hybrid EV Charging Infrastructure: A Stackelberg Game-Based Solution," *Sustainable Energy, Grids and Networks* (Elsevier). **Status:** Under major revision.
+
+Use the final published citation once it becomes available.
+
+**Cite the companion repository** when using the supporting materials for this study. The reference below identifies the paper's companion rather than the SEEMS project as a whole.
+
+> J. Dutta, Z. Husain, R. Mizouni, S. Singh, T. H. M. El-Fouly, and H. Otrok, "User-Centric Optimized Hybrid EV Charging Infrastructure: A Stackelberg Game-Based Solution: paper companion," GitHub repository, 2026. Available: [https://github.com/joy-dutta/hybrid-ev-charging-stackelberg](https://github.com/joy-dutta/hybrid-ev-charging-stackelberg).
+
+```bibtex
+@misc{hybrid_ev_charging_stackelberg_repo,
+  author       = {Dutta, Joy and Husain, Zainab and Mizouni, Rabeb and Singh, Shakti and El-Fouly, Tarek H. M. and Otrok, Hadi},
+  title        = {{User-Centric Optimized Hybrid EV Charging Infrastructure: A Stackelberg Game-Based Solution: paper companion}},
+  howpublished = {\url{https://github.com/joy-dutta/hybrid-ev-charging-stackelberg}},
+  year         = {2026},
+  note         = {Accessed: <month> <year>}
+}
+```
