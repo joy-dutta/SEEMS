@@ -23,4 +23,9 @@ Imagine a campus where charging queues build up when the working day ends. Dispa
 
 [Stackelberg companion repository](https://github.com/joy-dutta/hybrid-ev-charging-stackelberg). Use this companion to compare fixed and mobile fleets, trace a dispatch decision, or run an experiment on the same synthetic requests. It includes the simulator, inputs, saved results and run instructions. This companion requires authorized GitHub access.
 
+## Documents and simulation videos
+
+- [Model and appendix](documents/README.md): see how the simulator represents dispatch, prices and charging choices, and find the paper's supplementary material.
+- [Simulation videos](simulation-videos/README.md): follow arrivals, cumulative assignments and mobile deployments over a simulated shift.
+
 [Back to SEEMS](../README.md)

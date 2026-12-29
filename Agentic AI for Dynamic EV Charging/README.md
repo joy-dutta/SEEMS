@@ -23,4 +23,8 @@ A driver told to use a mobile charger instead of the nearest fixed station has a
 
 [IEEE Network reproducibility repository](https://github.com/joy-dutta/agentic-ai-dynamic-ev-charging). The public companion contains the simulator, seeds used in the study, saved results, and instructions for offline replay of the published comparison without an API key.
 
+## Experiment guides
+
+[Read the plain-language and technical guides](experiment-guides/README.md) to follow a charging decision, check the equations and settings, or find the public companion for offline replay.
+
 [Back to SEEMS](../README.md)

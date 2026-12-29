@@ -40,12 +40,11 @@ If you want to see what happens when drivers arrive, start with the arrival vide
 
 <a id="key-features"></a><a id="model-and-simulation-summary"></a><a id="note"></a><a id="technology-stack"></a><a id="use-cases"></a><a id="project-update"></a>
 
-- [Hybrid charging study](Optimized%20Hybrid%20Electric%20Vehicle%20Charging%20Infrastructure/README.md), [hybrid charging appendix](Supplementary%20Appendix%20-%20Stackelberg%20Paper.pdf) and [SEEMS technical notes](Technical_Document_SEEMS.pdf).
-- [EV arrivals](Video1_EV_Arrivals.mp4), [assignments](Video2_Assignments.mp4) and [full dynamics](Video3_FullDynamics.mp4).
+- **Stackelberg hybrid charging:** [model and appendix](Optimized%20Hybrid%20Electric%20Vehicle%20Charging%20Infrastructure/documents/README.md) and [simulation videos](Optimized%20Hybrid%20Electric%20Vehicle%20Charging%20Infrastructure/simulation-videos/README.md).
 
 <a id="role-in-agentic-ai-for-hybrid-ev-charging"></a><a id="proof-of-concept-experiment-used-in-the-ieee-network-article"></a><a id="controller-modes-compared"></a><a id="what-ev-satisfaction-means"></a><a id="extended-evaluation-for-the-paper-revision"></a><a id="repository-documents-for-reviewers"></a><a id="what-this-repository-does-not-claim"></a><a id="reproducibility-and-current-contents"></a>
 
-- [IEEE Network study](Agentic%20AI%20for%20Dynamic%20EV%20Charging/README.md), [plain-language guide](AGENTIC_EXPERIMENT_GUIDE_EASY_READ.pdf) and [technical recreation guide](AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf).
+- **IEEE Network:** [plain-language and technical experiment guides](Agentic%20AI%20for%20Dynamic%20EV%20Charging/experiment-guides/README.md).
 
 ## How to Cite
 
