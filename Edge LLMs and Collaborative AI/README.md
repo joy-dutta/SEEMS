@@ -21,6 +21,6 @@ Imagine two rooms asking for more cooling while the building is trying to stay w
 
 ## Paper companion
 
-[Collaborative edge AI companion repository](https://github.com/joy-dutta/edge-llms-collaborative-ai). The private companion contains the framework overview and application scenarios. It requires authorized GitHub access; public access is planned after acceptance and release approval.
+[Collaborative edge AI companion repository](https://github.com/joy-dutta/edge-llms-collaborative-ai). Use the framework guide to see which decisions stay local, which require agents to work together, and when a person should step in. The scenarios show how these roles could apply in buildings, healthcare, city services, and education. This companion requires authorized GitHub access.
 
 [Back to SEEMS](../README.md)

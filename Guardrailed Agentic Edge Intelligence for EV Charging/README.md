@@ -21,6 +21,6 @@ Suppose a fixed port goes offline while a driver needs a short stop for a person
 
 ## Paper companion
 
-[Guardrailed agentic edge EV charging companion repository](https://github.com/joy-dutta/guardrailed-agentic-edge-ev-charging). The private companion preserves the original evidence and figures and adds the simulator, archived experiments, training data and offline verification instructions. Public access is planned after acceptance and release approval.
+[Guardrailed agentic edge EV charging companion repository](https://github.com/joy-dutta/guardrailed-agentic-edge-ev-charging). Use this companion to check the five-seed weekday comparison, follow individual driver choices, or reproduce the offline checks. It includes the simulator, synthetic training data and figure guides. This companion requires authorized GitHub access.
 
 [Back to SEEMS](../README.md)

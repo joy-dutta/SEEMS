@@ -21,6 +21,6 @@ A charging service can produce thousands of recommendations or transaction recor
 
 ## Paper companion
 
-[Verification debt companion repository](https://github.com/joy-dutta/verification-debt-ai-production). The private companion contains the concept, four pillars and review scope. It requires authorized GitHub access; public access is planned after acceptance and release approval.
+[Verification debt companion repository](https://github.com/joy-dutta/verification-debt-ai-production). Use the framework guide to trace where checking work goes when a team accepts an AI output too soon. The review-scope note explains which kinds of studies and cases support the argument. This companion requires authorized GitHub access.
 
 [Back to SEEMS](../README.md)

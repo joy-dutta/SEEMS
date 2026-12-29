@@ -21,6 +21,6 @@ Imagine a campus where charging queues build up when the working day ends. Dispa
 
 ## Paper companion
 
-[Stackelberg companion repository](https://github.com/joy-dutta/hybrid-ev-charging-stackelberg). The private companion contains the simulator, archived and revised experiments, assumptions, data and run instructions. It requires authorized GitHub access; public access is planned after acceptance and release approval.
+[Stackelberg companion repository](https://github.com/joy-dutta/hybrid-ev-charging-stackelberg). Use this companion to compare fixed and mobile fleets, trace a dispatch decision, or run an experiment on the same synthetic requests. It includes the simulator, inputs, saved results and run instructions. This companion requires authorized GitHub access.
 
 [Back to SEEMS](../README.md)
