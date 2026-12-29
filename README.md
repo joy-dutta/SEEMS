@@ -32,24 +32,25 @@ As AI use spreads, the work of checking its outputs can grow faster than the tim
 
 Each paper page explains its contribution to SEEMS and links to a separate companion repository. Code, inputs, results and reproduction instructions are maintained with the relevant paper where applicable. A private companion requires authorized GitHub access; a paper and its code release can have different availability dates.
 
-## Guides and simulation examples
+## Leading research outcomes from SEEMS (published and unpublished)
 
-If you want to see what happens when drivers arrive, start with the arrival video, then watch how the simulator assigns requests and moves mobile chargers. The appendix and technical notes explain the rules and assumptions behind the hybrid charging study. For the IEEE Network comparison, the plain-language and technical guides show how we turn driver preferences and available charging options into decisions you can check.
+Dr. Joy Dutta is the lead author of the five papers below. They are listed in the same order as the research story above, with the publication or review status at the end of each reference.
 
+<a id="guides-and-simulation-examples"></a>
 <a id="existing-material"></a>
-
 <a id="key-features"></a><a id="model-and-simulation-summary"></a><a id="note"></a><a id="technology-stack"></a><a id="use-cases"></a><a id="project-update"></a>
 
-- **Stackelberg hybrid charging:** [model and appendix](Optimized%20Hybrid%20Electric%20Vehicle%20Charging%20Infrastructure/documents/README.md) and [simulation videos](Optimized%20Hybrid%20Electric%20Vehicle%20Charging%20Infrastructure/simulation-videos/README.md).
+1. J. Dutta, Z. Husain, R. Mizouni, S. Singh, T. H. M. El-Fouly, and H. Otrok, "User-Centric Optimized Hybrid EV Charging Infrastructure: A Stackelberg Game-Based Solution," *Sustainable Energy, Grids and Networks* (Elsevier). **Status:** Under major revision.
+2. J. Dutta, "Agentic AI for Dynamic EV Charging: Explainable Coordination of Fixed Charging Stations and Mobile Charging Vehicles," *IEEE Network*, vol. 40, no. 6, pp. 105-114, Nov. 2026, [doi: 10.1109/MNET.2026.3693605](https://doi.org/10.1109/MNET.2026.3693605). **Status:** Published.
+3. J. Dutta, Z. Husain, R. Mizouni, S. Singh, H. Otrok, and T. H. M. El-Fouly, "Guardrailed Agentic Edge Intelligence for Safe and Privacy-Preserving EV Charging Coordination," *Applied Energy*. **Status:** Submitted (Under Review).
+4. J. Dutta, R. Mizouni, S. Singh, H. Otrok, and T. H. M. El-Fouly, "Edge LLMs Meet Agentic and Collaborative AI: A Layered Framework with Distributed Intelligence and Human Oversight," *IEEE Open Journal of the Computer Society*. **Status:** Under review.
+5. J. Dutta, R. Mizouni, S. Singh, H. Otrok, and T. H. M. El-Fouly, "Verification Debt in AI-Assisted Production: Vibe Coding, Institutional Responsibility, and the Hidden Work of Generative AI Adoption," *IEEE Access*. **Status:** Under review.
 
 <a id="role-in-agentic-ai-for-hybrid-ev-charging"></a><a id="proof-of-concept-experiment-used-in-the-ieee-network-article"></a><a id="controller-modes-compared"></a><a id="what-ev-satisfaction-means"></a><a id="extended-evaluation-for-the-paper-revision"></a><a id="repository-documents-for-reviewers"></a><a id="what-this-repository-does-not-claim"></a><a id="reproducibility-and-current-contents"></a>
 
-- **IEEE Network:** [plain-language and technical experiment guides](Agentic%20AI%20for%20Dynamic%20EV%20Charging/experiment-guides/README.md).
-
 ## How to Cite
 
-- **Cite the paper** if you use a particular study's method, findings or framework. Use its published citation when available. For example: J. Dutta, "Agentic AI for Dynamic EV Charging: Explainable Coordination of Fixed Charging Stations and Mobile Charging Vehicles," *IEEE Network*, vol. 40, no. 6, pp. 105-114, Nov. 2026, [doi:10.1109/MNET.2026.3693605](https://doi.org/10.1109/MNET.2026.3693605).
-- **Cite the repository** if you use the SEEMS hub, its shared documentation or figures, or refer to the project as a whole:
+Use the citation below when referring to SEEMS as a project or using the hub's shared documentation or figures. To cite an individual paper, use the reference above and follow its paper page to the companion repository for paper-specific citation details.
 
 > J. Dutta, Z. Husain, R. Mizouni, S. Singh, T. H. M. El-Fouly, and H. Otrok,
 > "SEEMS: Smart Efficient Energy Management System for Charging Stations Infrastructure,"
